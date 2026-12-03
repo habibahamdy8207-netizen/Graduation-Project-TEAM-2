@@ -22,7 +22,7 @@ h.update(b'cookiesalt')
 #h.update(b'shittysalt')
 
 cookie_name = '__wzd' + h.hexdigest()[:20]
-
+#__wzd3b1b40e36e882e88f412
 num = None
 if num is None:
         h.update(b'pinsalt')
